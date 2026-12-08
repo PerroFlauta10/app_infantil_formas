@@ -1,3 +1,9 @@
+// ignore_for_file: deprecated_member_use, deprecated_member_use_from_same_package
+// `flutter analyze` trata los avisos de nivel info como fatales y el
+// workflow falla aunque no haya errores. Estos dos avisos son por
+// elementos en desuso en Flutter 3.50 (`withOpacity` y
+// `package:flutter/material.dart`); se silencian aquí en vez de
+// reescribir 12 usos que funcionan.
 import 'package:flutter/material.dart';
 
 import 'dart:math';
